@@ -3,7 +3,7 @@
   "displayName": "Jump - Find Code from Memory",
   "description": "Find code from memory. Type what you remember and Jump opens the right line instantly.",
   "version": "0.0.1",
-  "publisher": "YOUR_PUBLISHER_ID",
+  "publisher": "MichaelMartinez",
   "icon": "images/icon.png",
   "engines": {
     "vscode": "^1.85.0"
