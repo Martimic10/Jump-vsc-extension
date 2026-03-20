@@ -1,0 +1,74 @@
+{
+  "name": "jump",
+  "displayName": "Jump - Find Code from Memory",
+  "description": "Find code from memory. Type what you remember and Jump opens the right line instantly.",
+  "version": "0.0.1",
+  "publisher": "YOUR_PUBLISHER_ID",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "keywords": [
+    "search",
+    "code search",
+    "navigation",
+    "productivity",
+    "developer tools",
+    "vscode"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "jump.openSidebar",
+        "title": "Jump: Open Sidebar"
+      },
+      {
+        "command": "jump.runSearch",
+        "title": "Jump: Run Search"
+      },
+      {
+        "command": "jump.clearHighlight",
+        "title": "Jump: Clear Highlight"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "jump-sidebar",
+          "title": "Jump",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "jump-sidebar": [
+        {
+          "type": "webview",
+          "id": "jump.sidebarView",
+          "name": "Jump"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "typescript": "^5.3.0"
+  }
+}
